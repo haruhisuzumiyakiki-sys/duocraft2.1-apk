@@ -1,4 +1,6 @@
 {
-  "appName": "DuoCraft 2.1",
-  "appId": "com.duocraft.studio21"
+  "appName": "DuoCraft 2.0",
+  "appId": "com.duocraft.studio20",
+  "webDir": "www",
+  "allowMixedContent": true
 }
